@@ -1,0 +1,90 @@
+UCI ADULT DATASET - PREPROCESSING REPORT
+================================================
+Rows in downloaded dataset: 48842
+Rows after duplicate removal: 48790
+Duplicate rows detected and removed: 52
+Columns in raw dataset: 15
+Columns in cleaned dataset: 19
+
+Missing values before imputation:
+age                  0
+workclass         2799
+fnlwgt               0
+education            0
+education_num        0
+marital_status       0
+occupation        2809
+relationship         0
+race                 0
+sex                  0
+capital_gain         0
+capital_loss         0
+hours_per_week       0
+native_country     857
+income               0
+
+Missing values after cleaning:
+age                     0
+workclass               0
+fnlwgt                  0
+education               0
+education_num           0
+marital_status          0
+occupation              0
+relationship            0
+race                    0
+sex                     0
+capital_gain            0
+capital_loss            0
+hours_per_week          0
+native_country          0
+income                  0
+age_group               0
+work_hours_category     0
+net_capital             0
+has_capital_activity    0
+
+Outlier analysis (IQR method; selected columns capped, not deleted):
+{
+  "age": {
+    "lower_bound": -2.0,
+    "upper_bound": 78.0,
+    "outlier_count": 215
+  },
+  "fnlwgt": {
+    "lower_bound": -62521.875,
+    "upper_bound": 417683.125,
+    "outlier_count": 1453
+  },
+  "hours_per_week": {
+    "lower_bound": 32.5,
+    "upper_bound": 52.5,
+    "outlier_count": 13486
+  }
+}
+
+Final data types:
+age                       int64
+workclass                string
+fnlwgt                  float64
+education                string
+education_num             int64
+marital_status           string
+occupation               string
+relationship             string
+race                     string
+sex                      string
+capital_gain              int64
+capital_loss              int64
+hours_per_week          float64
+native_country           string
+income                   string
+age_group                string
+work_hours_category      string
+net_capital               int64
+has_capital_activity       int8
+
+Target distribution:
+income
+<=50K    37109
+>50K     11681
